@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satu Halaman - RevoU</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">RevoU</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#our-profile">Our Profile</a></li>
+                <li><a href="#portafolio">Portafolio</a></li>
+                <li><a href="#message-us">Message Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="home" class="hero-section">
+            <h1 id="welcome-message"></h1>
+            <p>Selamat datang di website resmi RevoU. Kami berkomitmen untuk menyediakan pendidikan teknologi terbaik dan membangun talenta digital masa depan.</p>
+        </section>
+
+        <section class="headquarter-section">
+            <h2>Our Headquarter</h2>
+            <div class="headquarter-list">
+                <div class="location">
+                    <i class="fas fa-city fa-3x"></i>
+                    <h3>Jakarta</h3>
+                </div>
+                <div class="location">
+                    <i class="fas fa-landmark fa-3x"></i>
+                    <h3>Bandung</h3>
+                </div>
+                <div class="location">
+                    <i class="fas fa-building fa-3x"></i>
+                    <h3>Surabaya</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="our-profile" class="profile-section">
+            <h2>Our Profile</h2>
+            <p>Selamat datang di halaman profil kami. RevoU adalah platform pelatihan teknologi terdepan yang berfokus pada pengembangan talenta digital di Indonesia. Kami berdedikasi untuk mencetak profesional-profesional yang siap kerja melalui kurikulum yang relevan dengan industri.</p>
+            <h3>Visi dan Misi</h3>
+            <div class="visi-misi-container">
+                <div class="visi">
+                    <h4>Visi</h4>
+                    <p>Menjadi pemimpin dalam pendidikan teknologi di Asia Tenggara, menciptakan ekosistem talenta digital yang berkelanjutan dan inovatif.</p>
+                </div>
+                <div class="misi">
+                    <h4>Misi</h4>
+                    <ul>
+                        <li>Menyediakan program pelatihan yang praktis dan berorientasi pada hasil.</li>
+                        <li>Bekerja sama dengan perusahaan-perusahaan teknologi terkemuka untuk memastikan relevansi kurikulum.</li>
+                        <li>Membantu lulusan kami mendapatkan pekerjaan impian di bidang teknologi.</li>
+                        <li>Menciptakan komunitas yang suportif bagi para pembelajar dan profesional.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="portafolio" class="portofolio-section">
+            <h2>Portafolio Kami</h2>
+            <p>Di halaman ini, kami menampilkan beberapa proyek dan pencapaian terbaik dari para alumni kami. Setiap proyek adalah bukti nyata dari keterampilan dan dedikasi yang mereka miliki.</p>
+            <div class="portofolio-grid">
+                <div class="portofolio-item">
+                    <div class="icon-container">
+                        <i class="fas fa-globe fa-4x"></i>
+                    </div>
+                    <h3>Proyek Web Interaktif</h3>
+                    <p>Proyek ini menggunakan JavaScript untuk membuat visualisasi data yang dinamis dan interaktif.</p>
+                </div>
+                <div class="portofolio-item">
+                    <div class="icon-container">
+                        <i class="fas fa-mobile-alt fa-4x"></i>
+                    </div>
+                    <h3>Aplikasi Mobile</h3>
+                    <p>Sebuah aplikasi mobile yang dirancang untuk membantu pengguna melacak kebiasaan sehari-hari mereka.</p>
+                </div>
+                <div class="portofolio-item">
+                    <div class="icon-container">
+                        <i class="fas fa-palette fa-4x"></i>
+                    </div>
+                    <h3>Desain UI/UX</h3>
+                    <p>Studi kasus desain antarmuka pengguna untuk e-commerce, berfokus pada pengalaman pengguna yang intuitif.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="message-us" class="message-us-section">
+            <h2>Message Us</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="nama">Nama</label>
+                    <input type="text" id="nama" name="nama" required>
+                </div>
+                <div class="form-group">
+                    <label for="tanggal-lahir">Tanggal Lahir</label>
+                    <input type="date" id="tanggal-lahir" name="tanggal-lahir" required>
+                </div>
+                <div class="form-group">
+                    <label for="jenis-kelamin">Jenis Kelamin</label>
+                    <select id="jenis-kelamin" name="jenis-kelamin" required>
+                        <option value="">Pilih</option>
+                        <option value="Laki-Laki">Laki-Laki</option>
+                        <option value="Perempuan">Perempuan</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="pesan">Pesan</label>
+                    <textarea id="pesan" name="pesan" rows="5" required></textarea>
+                </div>
+                <button type="submit">Submit</button>
+            </form>
+            <div id="form-output" class="form-output"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created By RevoU</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
